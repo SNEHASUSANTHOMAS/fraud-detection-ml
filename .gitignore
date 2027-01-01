@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Environment & Secrets
+.env
+
+# MLflow & Data & Logs
+mlruns/
+mlartifacts/
+data/
+logs/
+*.db
+*.sqlite
+
+# Reports & Artifacts
+evals/*.html
+evals/*.json
+!evals/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
