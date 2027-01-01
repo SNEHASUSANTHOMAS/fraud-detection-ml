@@ -8,6 +8,7 @@ import mlflow.xgboost
 import numpy as np
 import pandas as pd
 import xgboost as xgb
+
 xgb.XGBClassifier._estimator_type = "classifier"
 from evidently import Report
 from evidently.presets import DataDriftPreset
