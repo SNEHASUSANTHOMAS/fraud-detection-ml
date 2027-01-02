@@ -68,6 +68,9 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 - Open `http://127.0.0.1:8002/docs` to test `GET /health` and `POST /score`.
 
 ### Deploy on Render (Free Tier)
+- **Live API (Swagger UI):** https://fraud-detection-api-i3xm.onrender.com/docs
+- **Health Check:** https://fraud-detection-api-i3xm.onrender.com/health
+
 1. Go to [render.com](https://render.com) -> **New** -> **Blueprint**.
 2. Connect your GitHub repo (`SNEHASUSANTHOMAS/fraud-detection-ml`).
 3. Render reads [render.yaml](file:///home/yembo/Documents/fraud-detection-ml/render.yaml), builds the [Dockerfile](file:///home/yembo/Documents/fraud-detection-ml/Dockerfile) (which bakes the `champion` model into the image), and deploys `/health` and `/score` on the free tier.
