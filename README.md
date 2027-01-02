@@ -67,6 +67,11 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 - Open `http://127.0.0.1:8002/docs` to test `GET /health` and `POST /score`.
 
+### Deploy on Render (Free Tier)
+1. Go to [render.com](https://render.com) -> **New** -> **Blueprint**.
+2. Connect your GitHub repo (`SNEHASUSANTHOMAS/fraud-detection-ml`).
+3. Render reads [render.yaml](file:///home/yembo/Documents/fraud-detection-ml/render.yaml), builds the [Dockerfile](file:///home/yembo/Documents/fraud-detection-ml/Dockerfile) (which bakes the `champion` model into the image), and deploys `/health` and `/score` on the free tier.
+
 ## What's next
 1. **SHAP explanations**: Return top contributing features per flagged transaction so fraud analysts can see why a card was blocked.
 2. **Shadow deployment**: Score a challenger model on live traffic in parallel without acting on its decision before promoting.
