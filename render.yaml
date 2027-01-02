@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: fraud-detection-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: MLFLOW_TRACKING_URI
+        value: sqlite:///mlruns/mlflow.db
+      - key: MODEL_NAME
+        value: fraud-xgb
+      - key: MODEL_ALIAS
+        value: champion
