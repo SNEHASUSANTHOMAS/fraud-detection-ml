@@ -26,7 +26,7 @@ jobs:
         run: ruff check src/ tests/
 
       - name: Run unit & integration tests
-        run: pytest -v tests/
+        run: python -m pytest -v tests/
 
       - name: Run training & eval gate (PR-AUC > 0.70)
         run: |
